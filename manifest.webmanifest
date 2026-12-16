@@ -1,6 +1,6 @@
 {
   "name": "태경농원 주문 장부",
-  "short_name": "태경농원 장부",
+  "short_name": "태경농원",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
